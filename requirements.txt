@@ -1,0 +1,5 @@
+blablacar-api>=1.0.6
+streamlit>=1.32
+pandas>=2.0
+python-dotenv>=1.0
+python-dateutil>=2.9

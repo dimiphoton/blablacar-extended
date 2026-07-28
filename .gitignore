@@ -1,0 +1,19 @@
+# Environnement
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Données locales (ne pas versionner les jeux de données bruts)
+data/*.db*
+data/*.csv
+!data/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Streamlit
+.streamlit/
